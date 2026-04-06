@@ -46,6 +46,20 @@ This project analyzes Blinkit's business performance across key areas including 
 * Focus on high-performing marketing campaigns
 * Improve inventory handling and supplier quality
 
+<img width="1920" height="1080" alt="Screenshot 2026-04-06 230943" src="https://github.com/user-attachments/assets/59041baa-cecb-4528-8047-017780ca6c16" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-06 231015" src="https://github.com/user-attachments/assets/602182a8-f2f7-499e-ae87-c07fdffb5e7c" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-06 231020" src="https://github.com/user-attachments/assets/59428220-1856-41c0-91b3-897119ce2b12" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-06 231022" src="https://github.com/user-attachments/assets/1ef61345-9037-4ce3-b5e1-22ebe89a235d" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-06 231049" src="https://github.com/user-attachments/assets/da25c6c0-05a8-4c25-9687-cc237a337e8a" />
+
+
+
+
+
 ---
 
 ## 🛠 Tools Used
